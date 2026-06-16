@@ -7,4 +7,7 @@ export class WhatsappController {
   async qrcode(request: FastifyRequest, reply: FastifyReply){
 
   };
+  async sendMessage(request: FastifyRequest, reply: FastifyReply) {
+    //
+  };
 }
