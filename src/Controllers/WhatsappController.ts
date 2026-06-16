@@ -1,8 +1,10 @@
+import { FastifyRequest, FastifyReply } from 'fastify'
+
 export class WhatsappController {
-  async connect(request: any, reply: any) {
+  async connect(request: FastifyRequest, reply: FastifyReply) {
 
   };
-  async qrcode(request: any, reply: any){
+  async qrcode(request: FastifyRequest, reply: FastifyReply){
 
   };
 }

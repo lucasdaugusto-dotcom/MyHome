@@ -8,7 +8,7 @@
     // Environment Settings
     "module": "nodenext",
     "moduleResolution": "nodenext",
-    "target": "es2025",
+    "target": "es2022",
     "esModuleInterop": true,
     "types": ["node"],
     // For nodejs:
